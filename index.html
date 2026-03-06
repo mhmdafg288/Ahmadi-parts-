@@ -7,224 +7,186 @@
 
 <title>Ahmadi Parts | قطعات کامیون بنز</title>
 
-<meta name="description" content="Ahmadi Parts تامین کننده قطعات یدکی کامیون های بنز Actros Axor Atego و روغن موتور دیزل">
-<meta name="keywords" content="قطعات کامیون بنز, Actros parts, Axor parts, Atego parts, truck spare parts, diesel oil">
-<meta name="robots" content="index, follow">
+<meta name="description" content="فروش قطعات کامیون بنز آکتروس آکسور آتگو و خاور در هرات افغانستان">
 
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700&display=swap" rel="stylesheet">
 
 <style>
-
-*{
-box-sizing:border-box;
-}
 
 body{
 margin:0;
 font-family:'Vazirmatn',sans-serif;
-background:#f4f6f9;
-color:#222;
-}
-
-header{
-background:linear-gradient(120deg,#111,#333);
-color:white;
-text-align:center;
-padding:60px 20px;
-}
-
-header h1{
-margin:0;
-font-size:42px;
-}
-
-header p{
-color:#ccc;
-margin-top:10px;
-}
-
-nav{
-background:white;
-display:flex;
-justify-content:center;
-flex-wrap:wrap;
-box-shadow:0 4px 10px rgba(0,0,0,0.1);
-position:sticky;
-top:0;
-z-index:100;
-}
-
-nav a{
-padding:16px 22px;
-text-decoration:none;
-color:#222;
-font-weight:600;
-}
-
-nav a:hover{
-color:#c40000;
-}
-
-.hero{
-height:480px;
-background:url("https://images.unsplash.com/photo-1592833159155-c62df1b65634") center/cover no-repeat;
-display:flex;
-align-items:center;
-justify-content:center;
-}
-
-.hero-box{
-background:rgba(0,0,0,0.6);
-padding:40px 60px;
-border-radius:12px;
-color:white;
-text-align:center;
-}
-
-.hero-box h2{
-font-size:38px;
-margin:0;
-}
-
-.container{
-max-width:1200px;
-margin:auto;
-padding:70px 20px;
-}
-
-.section-title{
-text-align:center;
-margin-bottom:40px;
-}
-
-.section-title h2{
-font-size:34px;
-}
-
-.section-title p{
-color:#666;
-}
-
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
-}
-
-.card{
-background:white;
-padding:28px;
-border-radius:14px;
-box-shadow:0 6px 16px rgba(0,0,0,0.08);
-transition:0.3s;
-}
-
-.card:hover{
-transform:translateY(-7px);
-}
-
-.card h3{
-margin-top:0;
-color:#c40000;
-}
-
-.brand-section{
 background:#111;
 color:white;
 }
 
-.brand-card{
-background:#1f1f1f;
+/* header */
+
+header{
+background:black;
 padding:25px;
-border-radius:10px;
 text-align:center;
-font-weight:600;
+font-size:32px;
+font-weight:700;
+letter-spacing:2px;
 }
 
-.gallery img{
+/* nav */
+
+nav{
+background:#1c1c1c;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-size:18px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff0000;
+}
+
+/* hero */
+
+.hero{
+
+height:90vh;
+
+background-image:url("https://images.unsplash.com/photo-1625033442934-0a6f2e9c8c17");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:48px;
+background:rgba(0,0,0,0.6);
+padding:30px;
+border-radius:10px;
+
+animation:fadeIn 2s;
+
+}
+
+/* sections */
+
+section{
+padding:80px 40px;
+text-align:center;
+}
+
+/* cards */
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+
+}
+
+.card{
+
+background:#1b1b1b;
+padding:30px;
+border-radius:10px;
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 10px 30px rgba(0,0,0,.7);
+
+}
+
+.card img{
 width:100%;
 border-radius:10px;
 }
 
-.stats{
+/* gallery */
+
+.gallery{
+
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
 gap:20px;
-margin-top:40px;
+
 }
 
-.stat{
-background:white;
-padding:30px;
+.gallery img{
+
+width:100%;
 border-radius:10px;
-text-align:center;
-box-shadow:0 6px 15px rgba(0,0,0,0.08);
+transition:.4s;
+
 }
 
-.stat h3{
-margin:0;
-font-size:32px;
-color:#c40000;
+.gallery img:hover{
+
+transform:scale(1.08);
+
 }
 
-.contact-box{
-background:white;
-padding:40px;
-border-radius:12px;
-text-align:center;
-box-shadow:0 6px 18px rgba(0,0,0,0.08);
-}
+/* contact */
 
-.button{
-display:inline-block;
-background:#c40000;
-color:white;
-padding:14px 28px;
-border-radius:8px;
-text-decoration:none;
-margin-top:15px;
-font-weight:600;
-}
+.contact{
 
-.button:hover{
-background:#a30000;
-}
+background:#000;
 
-.map{
-margin-top:25px;
-border-radius:12px;
-overflow:hidden;
 }
 
 .whatsapp{
-position:fixed;
-bottom:25px;
-left:25px;
+
 background:#25D366;
+padding:15px 35px;
+display:inline-block;
+margin-top:20px;
 color:white;
-padding:14px 18px;
-border-radius:40px;
 text-decoration:none;
-font-weight:600;
-box-shadow:0 6px 15px rgba(0,0,0,0.25);
+font-size:20px;
+border-radius:8px;
+
 }
+
+/* footer */
 
 footer{
-background:#111;
-color:#bbb;
+
+background:#000;
+padding:25px;
 text-align:center;
-padding:30px;
-margin-top:60px;
+
 }
 
-@media(max-width:600px){
+/* animation */
 
-.hero-box h2{
-font-size:26px;
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(40px);
 }
 
-header h1{
-font-size:30px;
+to{
+opacity:1;
+transform:translateY(0);
 }
 
 }
@@ -235,153 +197,71 @@ font-size:30px;
 
 <body>
 
+
 <header>
 
-<h1>Ahmadi Parts</h1>
-
-<p>قطعات کامیون های تجاری بنز و روغن موتور دیزل</p>
+Ahmadi Parts
 
 </header>
 
+
 <nav>
 
-<a href="#home">خانه</a>
-<a href="#trucks">کامیون ها</a>
-<a href="#parts">قطعات</a>
-<a href="#oil">روغن موتور</a>
-<a href="#brands">برندها</a>
-<a href="#gallery">گالری</a>
-<a href="#about">درباره ما</a>
-<a href="#contact">تماس</a>
+<a href="#">خانه</a>
+<a href="#">قطعات کامیون</a>
+<a href="#">گالری قطعات</a>
+<a href="#">تماس</a>
 
 </nav>
 
-<section class="hero" id="home">
 
-<div class="hero-box">
+<div class="hero">
 
-<h2>مرجع قطعات کامیون های Mercedes-Benz</h2>
+<h1>
 
-<p>Actros | Axor | Atego</p>
+فروش تخصصی قطعات کامیون مرسدس بنز
 
-</div>
-
-</section>
-
-<div class="container" id="trucks">
-
-<div class="section-title">
-
-<h2>مدل های کامیون</h2>
-
-<p>قطعات کامیون های بنز</p>
+</h1>
 
 </div>
 
-<div class="grid">
+
+
+<section>
+
+<h2>قطعات کامیون های بنز</h2>
+
+<div class="cards">
 
 <div class="card">
-<h3>Mercedes Actros</h3>
-<p>قطعات موتور، گیربکس، ترمز و سیستم تعلیق</p>
+
+<img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a">
+
+<h3>قطعات Actros</h3>
+
+<p>قطعات کامل کامیون مرسدس بنز آکتروس</p>
+
 </div>
+
 
 <div class="card">
-<h3>Mercedes Axor</h3>
-<p>قطعات کامل کامیون آکسور</p>
+
+<img src="https://images.unsplash.com/photo-1629396139051-bfdb0b3c08bf">
+
+<h3>قطعات Atego</h3>
+
+<p>عرضه قطعات کامیون آتگو</p>
+
 </div>
+
 
 <div class="card">
-<h3>Mercedes Atego</h3>
-<p>قطعات کامیون آتگو</p>
-</div>
 
-</div>
+<img src="https://images.unsplash.com/photo-1621599537845-1a1f8a185da6">
 
-</div>
+<h3>قطعات Khavar</h3>
 
-<div class="container" id="parts">
-
-<div class="section-title">
-
-<h2>قطعات کامیون</h2>
-
-<p>انواع قطعات اصلی</p>
-
-</div>
-
-<div class="grid">
-
-<div class="card">
-<h3>قطعات موتور</h3>
-<p>پیستون، رینگ، یاتاقان، واشر سرسیلندر</p>
-</div>
-
-<div class="card">
-<h3>سیستم ترمز</h3>
-<p>لنت ترمز و دیسک ترمز</p>
-</div>
-
-<div class="card">
-<h3>سیستم تعلیق</h3>
-<p>کمک فنر و فنر</p>
-</div>
-
-<div class="card">
-<h3>گیربکس</h3>
-<p>قطعات انتقال قدرت</p>
-</div>
-
-</div>
-
-</div>
-
-<div class="container" id="oil">
-
-<div class="section-title">
-
-<h2>روغن موتور دیزل</h2>
-
-<p>مناسب کامیون های سنگین</p>
-
-</div>
-
-<div class="grid">
-
-<div class="card">
-<h3>20W-50</h3>
-<p>مناسب کار متوسط</p>
-</div>
-
-<div class="card">
-<h3>20W-60</h3>
-<p>مناسب شرایط سنگین</p>
-</div>
-
-<div class="card">
-<h3>CH-4 Diesel</h3>
-<p>استاندارد موتور های دیزل</p>
-</div>
-
-</div>
-
-</div>
-
-<section class="brand-section" id="brands">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>برند های قطعات</h2>
-
-</div>
-
-<div class="grid">
-
-<div class="brand-card">Bosch</div>
-<div class="brand-card">Mahle</div>
-<div class="brand-card">Mann Filter</div>
-<div class="brand-card">DT Spare Parts</div>
+<p>قطعات خاور 608 و 911</p>
 
 </div>
 
@@ -389,104 +269,66 @@ font-size:30px;
 
 </section>
 
-<div class="container" id="gallery">
 
-<div class="section-title">
 
-<h2>گالری کامیون</h2>
+<section>
 
-</div>
+<h2>گالری قطعات کامیون</h2>
 
-<div class="grid gallery">
+<div class="gallery">
 
-<img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7">
-<img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04">
-<img src="https://images.unsplash.com/photo-1592833159155-c62df1b65634">
+<img src="https://images.unsplash.com/photo-1605559424843-9e4c228d9d33">
 
-</div>
+<img src="https://images.unsplash.com/photo-1581093458791-9d42a7a0b97c">
 
-</div>
+<img src="https://images.unsplash.com/photo-1605559424843-9e4c228d9d33">
 
-<div class="container" id="about">
+<img src="https://images.unsplash.com/photo-1565043666747-69f6646db940">
 
-<div class="section-title">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
 
-<h2>درباره Ahmadi Parts</h2>
+<img src="https://images.unsplash.com/photo-1597007030739-6d2e0c1e8f1f">
 
 </div>
 
-<div class="card">
+</section>
 
-<p>
 
-Ahmadi Parts تامین کننده قطعات یدکی کامیون های بنز و روغن موتور دیزل است.  
-هدف ما ارائه قطعات با کیفیت برای رانندگان و شرکت های حمل و نقل می باشد.
 
-</p>
-
-</div>
-
-<div class="stats">
-
-<div class="stat">
-<h3>10+</h3>
-<p>سال تجربه</p>
-</div>
-
-<div class="stat">
-<h3>1000+</h3>
-<p>مشتری</p>
-</div>
-
-<div class="stat">
-<h3>500+</h3>
-<p>نوع قطعه</p>
-</div>
-
-</div>
-
-</div>
-
-<div class="container" id="contact">
-
-<div class="section-title">
+<section class="contact">
 
 <h2>تماس با ما</h2>
 
-</div>
+<p>
 
-<div class="contact-box">
+هرات افغانستان  
+سرک حلقوی  
+پارکینگ کمیسیون بین ولایتی
 
-<h3>Ahmadi Parts</h3>
+</p>
 
-<p>هرات افغانستان — سرک حلقوی — داخل پارکینگ کمیسیون بین ولایتی هرات</p>
+<p>
 
-<p>WhatsApp: 0093796119045</p>
+شماره تماس  
+0093796119045
 
-<a class="button" href="https://wa.me/93796119045">تماس در واتساپ</a>
-
-<div class="map">
-
-<iframe src="https://maps.google.com/maps?q=Herat&t=&z=13&ie=UTF8&iwloc=&output=embed"
-width="100%" height="300" frameborder="0"></iframe>
-
-</div>
-
-</div>
-
-</div>
+</p>
 
 <a class="whatsapp" href="https://wa.me/93796119045">
 
-WhatsApp
+ارتباط در واتساپ
 
 </a>
 
+</section>
+
+
 <footer>
 
-<p>© 2026 Ahmadi Parts</p>
+© Ahmadi Parts Herat Afghanistan
 
 </footer>
+
 
 </body>
 </html>
