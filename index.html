@@ -1,194 +1,155 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
 
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
 
-<title>Ahmadi Parts | قطعات کامیون بنز</title>
+<title>Ahmadi Parts | لوازم یدکی کامیون بنز</title>
 
-<meta name="description" content="فروش قطعات کامیون بنز آکتروس آکسور آتگو و خاور در هرات افغانستان">
+<meta name="description" content="Ahmadi Parts مرکز تخصصی لوازم یدکی کامیون های مرسدس بنز در هرات افغانستان">
 
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700&display=swap" rel="stylesheet">
 
 <style>
 
 body{
+font-family:Vazirmatn;
 margin:0;
-font-family:'Vazirmatn',sans-serif;
-background:#111;
+background:#0f172a;
 color:white;
+scroll-behavior:smooth
 }
-
-/* header */
 
 header{
-background:black;
-padding:25px;
+background:linear-gradient(90deg,#0284c7,#2563eb);
+padding:20px;
+font-size:30px;
 text-align:center;
-font-size:32px;
-font-weight:700;
-letter-spacing:2px;
+font-weight:bold
 }
 
-/* nav */
-
 nav{
-background:#1c1c1c;
-padding:15px;
-text-align:center;
+display:flex;
+justify-content:center;
+gap:30px;
+background:#020617;
+padding:15px
 }
 
 nav a{
 color:white;
-margin:20px;
 text-decoration:none;
-font-size:18px;
-transition:.3s;
+font-size:16px;
+transition:.3s
 }
 
 nav a:hover{
-color:#ff0000;
+color:#38bdf8
 }
 
-/* hero */
-
 .hero{
-
-height:90vh;
-
-background-image:url("https://images.unsplash.com/photo-1625033442934-0a6f2e9c8c17");
-
-background-size:cover;
-background-position:center;
-
+height:500px;
+background:url("https://images.unsplash.com/photo-1605559424843-9e4c228ebfd3") center/cover;
 display:flex;
 align-items:center;
 justify-content:center;
-
-text-align:center;
-
+text-align:center
 }
 
 .hero h1{
-
-font-size:48px;
-background:rgba(0,0,0,0.6);
-padding:30px;
+background:rgba(0,0,0,.6);
+padding:25px;
 border-radius:10px;
-
-animation:fadeIn 2s;
-
+font-size:42px;
+animation:fade 2s
 }
 
-/* sections */
+@keyframes fade{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1}
+}
 
 section{
-padding:80px 40px;
-text-align:center;
+padding:70px 10%
 }
 
-/* cards */
+.title{
+text-align:center;
+font-size:30px;
+margin-bottom:40px
+}
 
-.cards{
-
+.grid{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:30px;
-
+gap:25px
 }
 
 .card{
-
-background:#1b1b1b;
-padding:30px;
-border-radius:10px;
-
-transition:.4s;
-
+background:#020617;
+border-radius:12px;
+overflow:hidden;
+transition:.4s
 }
 
 .card:hover{
-
 transform:translateY(-10px);
-box-shadow:0 10px 30px rgba(0,0,0,.7);
-
+box-shadow:0 20px 40px rgba(0,0,0,.6)
 }
 
 .card img{
 width:100%;
-border-radius:10px;
+height:220px;
+object-fit:cover
 }
 
-/* gallery */
-
-.gallery{
-
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-
+.card h3{
+padding:15px;
+font-size:18px
 }
 
-.gallery img{
-
-width:100%;
-border-radius:10px;
-transition:.4s;
-
+.filter{
+text-align:center;
+margin-bottom:30px
 }
 
-.gallery img:hover{
-
-transform:scale(1.08);
-
-}
-
-/* contact */
-
-.contact{
-
-background:#000;
-
+.filter button{
+margin:5px;
+padding:10px 18px;
+border:none;
+background:#2563eb;
+color:white;
+border-radius:6px;
+cursor:pointer
 }
 
 .whatsapp{
-
-background:#25D366;
-padding:15px 35px;
-display:inline-block;
-margin-top:20px;
-color:white;
+position:fixed;
+bottom:25px;
+left:25px;
+background:#22c55e;
+padding:15px 20px;
+border-radius:40px;
 text-decoration:none;
-font-size:20px;
-border-radius:8px;
-
+color:white;
+font-size:16px
 }
 
-/* footer */
+.map{
+width:100%;
+height:350px;
+border:0;
+border-radius:10px
+}
 
 footer{
-
-background:#000;
-padding:25px;
+background:#020617;
+padding:30px;
 text-align:center;
-
-}
-
-/* animation */
-
-@keyframes fadeIn{
-
-from{
-opacity:0;
-transform:translateY(40px);
-}
-
-to{
-opacity:1;
-transform:translateY(0);
-}
-
+font-size:14px;
+margin-top:40px
 }
 
 </style>
@@ -197,72 +158,95 @@ transform:translateY(0);
 
 <body>
 
-
 <header>
-
 Ahmadi Parts
-
 </header>
-
 
 <nav>
 
-<a href="#">خانه</a>
-<a href="#">قطعات کامیون</a>
-<a href="#">گالری قطعات</a>
-<a href="#">تماس</a>
+<a href="#trucks">کامیون ها</a>
+<a href="#parts">قطعات</a>
+<a href="#oil">روغن موتور</a>
+<a href="#contact">تماس</a>
 
 </nav>
-
 
 <div class="hero">
 
 <h1>
-
-فروش تخصصی قطعات کامیون مرسدس بنز
-
+مرکز تخصصی لوازم یدکی کامیون های مرسدس بنز
 </h1>
 
 </div>
 
 
+<section id="trucks">
 
-<section>
+<div class="title">
+مدل های کامیون بنز
+</div>
 
-<h2>قطعات کامیون های بنز</h2>
-
-<div class="cards">
+<div class="grid">
 
 <div class="card">
+<img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7">
+<h3>Mercedes Khavar</h3>
+</div>
 
+<div class="card">
+<img src="https://images.unsplash.com/photo-1625944230945-1b7dd3e0d9a8">
+<h3>Mercedes Atego</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537">
+<h3>Mercedes Axor</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605559424843-9e4c228ebfd3">
+<h3>Mercedes Actros</h3>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="parts">
+
+<div class="title">
+قطعات یدکی
+</div>
+
+<div class="filter">
+
+<button onclick="filter('all')">همه</button>
+<button onclick="filter('filter')">فیلتر</button>
+<button onclick="filter('light')">چراغ</button>
+
+</div>
+
+<div class="grid" id="partsGrid">
+
+<div class="card filter">
+<img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232">
+<h3>فیلتر هوا</h3>
+</div>
+
+<div class="card light">
 <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a">
-
-<h3>قطعات Actros</h3>
-
-<p>قطعات کامل کامیون مرسدس بنز آکتروس</p>
-
+<h3>چراغ کامیون</h3>
 </div>
 
-
-<div class="card">
-
-<img src="https://images.unsplash.com/photo-1629396139051-bfdb0b3c08bf">
-
-<h3>قطعات Atego</h3>
-
-<p>عرضه قطعات کامیون آتگو</p>
-
+<div class="card light">
+<img src="https://images.unsplash.com/photo-1612817288484-6f916006741a">
+<h3>لامپ جلو</h3>
 </div>
 
-
-<div class="card">
-
-<img src="https://images.unsplash.com/photo-1621599537845-1a1f8a185da6">
-
-<h3>قطعات Khavar</h3>
-
-<p>قطعات خاور 608 و 911</p>
-
+<div class="card filter">
+<img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9">
+<h3>فیلتر روغن</h3>
 </div>
 
 </div>
@@ -270,65 +254,102 @@ Ahmadi Parts
 </section>
 
 
+<section id="oil">
 
-<section>
+<div class="title">
+روغن موتور
+</div>
 
-<h2>گالری قطعات کامیون</h2>
+<div class="grid">
 
-<div class="gallery">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e">
+<h3>Benzol 20W60</h3>
+</div>
 
-<img src="https://images.unsplash.com/photo-1605559424843-9e4c228d9d33">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601524909162-ae8725290836">
+<h3>Rulexx Oil</h3>
+</div>
 
-<img src="https://images.unsplash.com/photo-1581093458791-9d42a7a0b97c">
-
-<img src="https://images.unsplash.com/photo-1605559424843-9e4c228d9d33">
-
-<img src="https://images.unsplash.com/photo-1565043666747-69f6646db940">
-
-<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
-
-<img src="https://images.unsplash.com/photo-1597007030739-6d2e0c1e8f1f">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f">
+<h3>Heavy Duty 20W60</h3>
+</div>
 
 </div>
 
 </section>
 
 
+<section id="contact">
 
-<section class="contact">
-
-<h2>تماس با ما</h2>
+<div class="title">
+تماس با ما
+</div>
 
 <p>
-
-هرات افغانستان  
-سرک حلقوی  
-پارکینگ کمیسیون بین ولایتی
-
+📍 هرات افغانستان - سرک حلقوی - پارکینگ کمیسیون بین ولایتی
 </p>
 
 <p>
-
-شماره تماس  
-0093796119045
-
+📱 واتساپ : 0093796119045
 </p>
 
-<a class="whatsapp" href="https://wa.me/93796119045">
+<iframe class="map"
+src="https://maps.google.com/maps?q=Herat&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
 
-ارتباط در واتساپ
+</section>
 
+
+<a class="whatsapp"
+href="https://wa.me/93796119045">
+واتساپ
 </a>
-
-</section>
 
 
 <footer>
 
-© Ahmadi Parts Herat Afghanistan
+© 2025 Ahmadi Parts
 
 </footer>
 
 
+<script>
+
+function filter(type){
+
+let items=document.querySelectorAll("#partsGrid .card")
+
+items.forEach(el=>{
+
+if(type==="all"){
+
+el.style.display="block"
+
+}
+
+else{
+
+if(el.classList.contains(type)){
+
+el.style.display="block"
+
+}else{
+
+el.style.display="none"
+
+}
+
+}
+
+})
+
+}
+
+</script>
+
 </body>
+
 </html>
