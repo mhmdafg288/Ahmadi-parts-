@@ -4,163 +4,26 @@
 <head>
 
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Ahmadi Parts | لوازم یدکی کامیون بنز</title>
 
-<meta name="description" content="Ahmadi Parts مرکز تخصصی لوازم یدکی کامیون های مرسدس بنز در هرات افغانستان">
+<meta name="description" content="مرکز تخصصی قطعات کامیون مرسدس بنز در هرات">
 
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 
-<style>
-
-body{
-font-family:Vazirmatn;
-margin:0;
-background:#0f172a;
-color:white;
-scroll-behavior:smooth
-}
-
-header{
-background:linear-gradient(90deg,#0284c7,#2563eb);
-padding:20px;
-font-size:30px;
-text-align:center;
-font-weight:bold
-}
-
-nav{
-display:flex;
-justify-content:center;
-gap:30px;
-background:#020617;
-padding:15px
-}
-
-nav a{
-color:white;
-text-decoration:none;
-font-size:16px;
-transition:.3s
-}
-
-nav a:hover{
-color:#38bdf8
-}
-
-.hero{
-height:500px;
-background:url("https://images.unsplash.com/photo-1605559424843-9e4c228ebfd3") center/cover;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center
-}
-
-.hero h1{
-background:rgba(0,0,0,.6);
-padding:25px;
-border-radius:10px;
-font-size:42px;
-animation:fade 2s
-}
-
-@keyframes fade{
-from{opacity:0;transform:translateY(40px)}
-to{opacity:1}
-}
-
-section{
-padding:70px 10%
-}
-
-.title{
-text-align:center;
-font-size:30px;
-margin-bottom:40px
-}
-
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px
-}
-
-.card{
-background:#020617;
-border-radius:12px;
-overflow:hidden;
-transition:.4s
-}
-
-.card:hover{
-transform:translateY(-10px);
-box-shadow:0 20px 40px rgba(0,0,0,.6)
-}
-
-.card img{
-width:100%;
-height:220px;
-object-fit:cover
-}
-
-.card h3{
-padding:15px;
-font-size:18px
-}
-
-.filter{
-text-align:center;
-margin-bottom:30px
-}
-
-.filter button{
-margin:5px;
-padding:10px 18px;
-border:none;
-background:#2563eb;
-color:white;
-border-radius:6px;
-cursor:pointer
-}
-
-.whatsapp{
-position:fixed;
-bottom:25px;
-left:25px;
-background:#22c55e;
-padding:15px 20px;
-border-radius:40px;
-text-decoration:none;
-color:white;
-font-size:16px
-}
-
-.map{
-width:100%;
-height:350px;
-border:0;
-border-radius:10px
-}
-
-footer{
-background:#020617;
-padding:30px;
-text-align:center;
-font-size:14px;
-margin-top:40px
-}
-
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
 
 </head>
+
 
 <body>
 
 <header>
+
+<div class="logo">
 Ahmadi Parts
-</header>
+</div>
 
 <nav>
 
@@ -171,184 +34,175 @@ Ahmadi Parts
 
 </nav>
 
-<div class="hero">
+</header>
 
-<h1>
-مرکز تخصصی لوازم یدکی کامیون های مرسدس بنز
-</h1>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Ahmadi Parts</h1>
+
+<p>
+مرکز تخصصی قطعات کامیون های مرسدس بنز
+</p>
 
 </div>
+
+</section>
+
 
 
 <section id="trucks">
 
-<div class="title">
-مدل های کامیون بنز
-</div>
+<h2>مدل کامیون های بنز</h2>
 
 <div class="grid">
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Mercedes-Benz_LK_814.jpg">
+
 <h3>Mercedes Khavar</h3>
+
 </div>
 
+
 <div class="card">
-<img src="https://images.unsplash.com/photo-1625944230945-1b7dd3e0d9a8">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Mercedes-Benz_Atego_1224.jpg">
+
 <h3>Mercedes Atego</h3>
+
 </div>
 
+
 <div class="card">
-<img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Mercedes-Benz_Axor_1840.jpg">
+
 <h3>Mercedes Axor</h3>
+
 </div>
 
+
 <div class="card">
-<img src="https://images.unsplash.com/photo-1605559424843-9e4c228ebfd3">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Mercedes-Benz_Actros.jpg">
+
 <h3>Mercedes Actros</h3>
+
 </div>
 
 </div>
 
 </section>
+
 
 
 <section id="parts">
 
-<div class="title">
-قطعات یدکی
-</div>
-
-<div class="filter">
-
-<button onclick="filter('all')">همه</button>
-<button onclick="filter('filter')">فیلتر</button>
-<button onclick="filter('light')">چراغ</button>
-
-</div>
-
-<div class="grid" id="partsGrid">
-
-<div class="card filter">
-<img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232">
-<h3>فیلتر هوا</h3>
-</div>
-
-<div class="card light">
-<img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a">
-<h3>چراغ کامیون</h3>
-</div>
-
-<div class="card light">
-<img src="https://images.unsplash.com/photo-1612817288484-6f916006741a">
-<h3>لامپ جلو</h3>
-</div>
-
-<div class="card filter">
-<img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9">
-<h3>فیلتر روغن</h3>
-</div>
-
-</div>
-
-</section>
-
-
-<section id="oil">
-
-<div class="title">
-روغن موتور
-</div>
+<h2>قطعات یدکی</h2>
 
 <div class="grid">
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e">
-<h3>Benzol 20W60</h3>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Oil_filter.jpg">
+
+<h3>فیلتر روغن</h3>
+
 </div>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1601524909162-ae8725290836">
-<h3>Rulexx Oil</h3>
-</div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f">
-<h3>Heavy Duty 20W60</h3>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Air_filter.jpg">
+
+<h3>فیلتر هوا</h3>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Headlamp.jpg">
+
+<h3>چراغ جلو کامیون</h3>
+
 </div>
 
 </div>
 
 </section>
+
+
+
+<section id="oil">
+
+<h2>روغن موتور کامیون</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Motor_oil.jpg">
+
+<h3>Benzol 20W60</h3>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Motor_oil.jpg">
+
+<h3>Rulexx Engine Oil</h3>
+
+</div>
+
+</div>
+
+</section>
+
 
 
 <section id="contact">
 
-<div class="title">
-تماس با ما
-</div>
+<h2>تماس با ما</h2>
 
 <p>
-📍 هرات افغانستان - سرک حلقوی - پارکینگ کمیسیون بین ولایتی
+
+📍 هرات افغانستان  
+سرک حلقوی  
+پارکینگ کمیسیون بین ولایتی
+
 </p>
 
 <p>
-📱 واتساپ : 0093796119045
+
+📱 WhatsApp  
+0093796119045
+
 </p>
 
-<iframe class="map"
-src="https://maps.google.com/maps?q=Herat&t=&z=13&ie=UTF8&iwloc=&output=embed">
-</iframe>
+<a class="whatsapp" href="https://wa.me/93796119045">
+
+تماس واتساپ
+
+</a>
 
 </section>
 
 
-<a class="whatsapp"
-href="https://wa.me/93796119045">
-واتساپ
-</a>
-
-
 <footer>
 
-© 2025 Ahmadi Parts
+© Ahmadi Parts
 
 </footer>
 
 
-<script>
-
-function filter(type){
-
-let items=document.querySelectorAll("#partsGrid .card")
-
-items.forEach(el=>{
-
-if(type==="all"){
-
-el.style.display="block"
-
-}
-
-else{
-
-if(el.classList.contains(type)){
-
-el.style.display="block"
-
-}else{
-
-el.style.display="none"
-
-}
-
-}
-
-})
-
-}
-
-</script>
+<script src="script.js"></script>
 
 </body>
 
