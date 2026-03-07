@@ -1,101 +1,89 @@
- body{
+/* فونت فارسی */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700&display=swap');
 
-font-family:Vazirmatn;
-margin:0;
-background:#0f172a;
-color:white;
-
+/* تنظیمات کلی */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-header{
-
-display:flex;
-justify-content:space-between;
-padding:20px;
-background:#020617;
-
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: #f4f4f4;
+    color: #222;
+    line-height: 1.7;
 }
 
-nav a{
-
-color:white;
-margin:0 10px;
-text-decoration:none;
-font-size:16px;
-
+/* هدر */
+header {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
 }
 
-.hero{
-
-height:500px;
-
-background:url("https://upload.wikimedia.org/wikipedia/commons/9/9b/Mercedes-Benz_Actros.jpg");
-
-background-size:cover;
-background-position:center;
-
-display:flex;
-align-items:center;
-justify-content:center;
-
+header h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
 }
 
-.hero-text{
-
-background:rgba(0,0,0,0.6);
-padding:30px;
-border-radius:10px;
-text-align:center;
-
+/* منو */
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
 }
 
-.grid{
-
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
-padding:40px;
-
+nav a:hover {
+    color: #fff;
 }
 
-.card{
-
-background:#020617;
-border-radius:10px;
-overflow:hidden;
-
+/* بخش Hero */
+.hero {
+    height: 450px;
+    background: url('images/actros.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
 }
 
-.card img{
-
-width:100%;
-height:200px;
-object-fit:cover;
-
+.hero-text h1 {
+    font-size: 36px;
+    color: white;
+    text-shadow: 0 0 10px black;
 }
 
-.card h3{
-
-padding:15px;
-
+.hero-text p {
+    font-size: 20px;
+    color: #f1f1f1;
+    margin-top: 10px;
+    text-shadow: 0 0 8px black;
 }
 
-.whatsapp{
-
-display:inline-block;
-background:#22c55e;
-padding:12px 20px;
-border-radius:30px;
-color:white;
-text-decoration:none;
-
+/* فوتر */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
 }
 
-footer{
+/* نسخه موبایل */
+@media (max-width: 600px) {
+    .hero {
+        height: 350px;
+    }
 
-background:#020617;
-text-align:center;
-padding:30px;
-margin-top:40px;
+    .hero-text h1 {
+        font-size: 28px;
+    }
 
+    .hero-text p {
+        font-size: 18px;
+    }
 }
